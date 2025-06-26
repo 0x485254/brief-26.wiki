@@ -14,7 +14,7 @@ Ce document décrit l’architecture globale du projet EasyGroup, en précisant 
 | Authentification | Spring Security (JWT recommandé) |
 | Tests       | JUnit, Mockito                     |
 | CI/CD       | GitLab CI                          |
-| Conteneurs  | Docker, Nginx Proxy Manager        |
+| Conteneurs  | Docker, Caddy        |
 
 ---
 
