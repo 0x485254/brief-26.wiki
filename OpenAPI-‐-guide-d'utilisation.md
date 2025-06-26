@@ -13,7 +13,7 @@ Ce guide explique comment utiliser le fichier `easygroup-openapi.yaml` pour :
 Le fichier se trouve dans le dépôt à l’emplacement suivant :
 
 ```
-/docs/api/easygroup-openapi-complet.yaml
+/docs/api/easygroup-openapi.yaml
 ```
 
 ---
