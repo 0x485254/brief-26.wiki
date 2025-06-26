@@ -1,6 +1,6 @@
 # 📡 Contrat d'API – EasyGroup (Backend → Frontend)
 
-Ce document décrit **l’ensemble des endpoints RESTful** exposés par l’API backend d’EasyGroup, y compris les routes spécifiques à l’administration.
+Ce document décrit **l’ensemble des endpoints RESTful** exposés par l’API backend d’EasyGroup, y compris les routes utilisateur et admin.
 
 ---
 
@@ -9,19 +9,48 @@ Ce document décrit **l’ensemble des endpoints RESTful** exposés par l’API 
 ### `POST /api/auth/login`
 Authentifie un utilisateur et retourne un token JWT.
 
+**Body** :
+```json
+{ "email": "user@example.com", "password": "string" }
+```
+
+---
+
+### `POST /api/auth/register`
+Crée un nouveau compte utilisateur.
+
+**Body** :
+```json
+{
+  "firstName": "Alice",
+  "lastName": "Dupont",
+  "email": "alice@example.com",
+  "password": "monSuperMotDePasse"
+}
+```
+
+**Réponse (201)** :
+```json
+{
+  "id": 101,
+  "email": "alice@example.com",
+  "isActivated": false
+}
+```
+
 ---
 
 ## 👤 Utilisateur
 
 ### `GET /api/users/me`
-Retourne les informations de l'utilisateur connecté.
+Retourne les informations de l'utilisateur connecté (token requis).
 
 ---
 
 ## 📄 Listes
 
 ### `GET /api/users/{userId}/lists`
-Liste les listes d’un utilisateur (privées et partagées).
+Liste toutes les listes visibles par l’utilisateur.
 
 ### `POST /api/users/{userId}/lists`
 Crée une nouvelle liste.
@@ -66,17 +95,17 @@ Supprime une personne.
 ## 🎲 Tirages
 
 ### `POST /api/users/{userId}/lists/{listId}/draws`
-Crée un tirage aléatoire.
+Crée un nouveau tirage.
 
 ### `GET /api/users/{userId}/lists/{listId}/draws`
-Liste les tirages effectués pour une liste.
+Liste les tirages d'une liste.
 
 ---
 
 ## 👪 Groupes
 
 ### `GET /api/draws/{drawId}/groups`
-Récupère les groupes associés à un tirage.
+Récupère les groupes générés pour un tirage.
 
 ---
 
@@ -88,40 +117,22 @@ Récupère les groupes associés à un tirage.
 Liste tous les utilisateurs.
 
 ### `DELETE /api/admin/users/{userId}`
-Supprime un utilisateur par son identifiant.
+Supprime un utilisateur.
 
 ### `GET /api/admin/stats`
-Retourne les statistiques globales :
-
-```json
-{
-  "totalUsers": 150,
-  "avgListsPerUser": 3.2,
-  "avgPersonsPerList": 12.8,
-  "avgGroupsPerList": 2.5,
-  "sharedListsCount": 28,
-  "avgUsersPerSharedList": 1.6
-}
-```
+Statistiques globales du système.
 
 ### `GET /api/admin/settings`
-Retourne les réglages globaux de l’application.
+Récupère les réglages du site.
 
 ### `PUT /api/admin/settings`
-Modifie les réglages globaux :
-
-```json
-{
-  "siteTitle": "EasyGroup",
-  "primaryColor": "#CC0033",
-  "logoUrl": "/assets/logo.png"
-}
-```
+Modifie les réglages globaux.
 
 ---
 
-## ⚙️ Détails techniques
+## ⚙️ Techniques
 
-- Toutes les routes (sauf `/auth/login`) nécessitent un JWT valide dans l’en-tête `Authorization`.
-- Format des données : JSON uniquement.
-- Respect du RESTful : noms de ressources, hiérarchie utilisateur > liste > personne / tirage.
+- Toutes les routes (sauf `/auth/login` et `/auth/register`) nécessitent un token JWT.
+- Données échangées en JSON.
+- Identifiants numériques (`userId`, `listId`, etc.).
+- Architecture RESTful propre et hiérarchique.
