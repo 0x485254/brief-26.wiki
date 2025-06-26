@@ -26,7 +26,7 @@ L’interface est pensée **mobile-first** et utilise une architecture **SPA (Si
 | BDD | MySQL / MariaDB |
 | CI/CD | GitLab CI + Docker |
 | Auth | JWT ou session sécurisée |
-| Déploiement | Docker, Nginx Proxy Manager |
+| Déploiement | Docker, Caddy |
 
 ---
 
