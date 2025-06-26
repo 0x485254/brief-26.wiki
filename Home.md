@@ -55,10 +55,10 @@ L’interface est pensée **mobile-first** et utilise une architecture **SPA (Si
 
 | Module              | Statut    |
 |---------------------|-----------|
-| Authentification    | 🔧 En cours |
-| Gestion des listes  | ✅ Terminé |
+| Authentification    | ⏳ À faire  |
+| Gestion des listes  | ⏳ À faire |
 | Création de tirages | ⏳ À faire |
-| Partage de données  | 🔧 En cours |
+| Partage de données  | ⏳ À faire  |
 
 ---
 
