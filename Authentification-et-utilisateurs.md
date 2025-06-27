@@ -1,4 +1,4 @@
-# 🔐 Authentification & Utilisateurs - Mathis + Collaboration du groupe entier
+# 🔐 Authentification & Utilisateurs - Mathis 
 
 ## 📁 Fichiers à créer
 
