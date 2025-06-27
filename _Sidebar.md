@@ -18,4 +18,4 @@
 - [📦 Vue d’ensemble](Backend-decoupage)
   - [🔐 Authentification et utilisateurs](Authentification-et-utilisateurs)
   - [📝 Gestion des listes et partage](Gestion-des-listes-et-partage)
-  - [🎯 Gestion des Tirages & Groupes](Gestion-des-Tirages-&-Groupes-%E2%80%93-Mohamed)
+  - [Gestion des Tirages & Groupes](Gestion-des-Tirages-&-Groupes)
