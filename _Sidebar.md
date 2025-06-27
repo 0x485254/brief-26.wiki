@@ -23,4 +23,5 @@
 
 # Helpers
   - [Supprimer un fichier ou dossier de l'indexe Git](Supprimer-un-fichier-ou-dossier-de-l'indexe-Git)
+  - [application-local.properties](application-local.properties)
 
