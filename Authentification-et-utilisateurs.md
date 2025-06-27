@@ -1,4 +1,4 @@
-# 🔐 Authentification & Utilisateurs – Mathis
+# 🔐 Authentification & Utilisateurs
 
 ## 📁 Fichiers à créer
 
