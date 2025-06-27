@@ -1,4 +1,4 @@
-#🎯 Gestion des Tirages & Groupes – Mohamed
+# 🎯 Gestion des Tirages & Groupes – Mohamed
 
 ## 📁 Arborescence & Fichiers à créer
 
