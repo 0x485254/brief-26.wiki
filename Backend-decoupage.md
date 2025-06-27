@@ -13,6 +13,9 @@ Mohamed | Tirages & groupes
 
 <hr>
 <h2>🔐 Mathis — Authentification &amp; utilisateurs</h2>
+
+👉 [Voir la page dédiée à Mathis](Authentification---Utilisateurs---Mathis)
+
 <h3>📁 Fichiers à créer</h3>
 <ul>
 <li>
