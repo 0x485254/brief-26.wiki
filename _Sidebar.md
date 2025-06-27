@@ -20,3 +20,7 @@
   - [📝 Gestion des listes et partage](Gestion-des-listes-et-partage)
   - [🎯 Gestion des Tirages & Groupes](Gestion-des-Tirages-&-Groupes)
   - [🙍‍♀️ Gestion des Personnes & Filtres](Gestion-des-Personnes-&-Filtres)
+
+# Helpers
+  - [Supprimer un fichier ou dossier de l'indexe Git](Supprimer-un-fichier-ou-dossier-de-l'indexe-Git)
+
