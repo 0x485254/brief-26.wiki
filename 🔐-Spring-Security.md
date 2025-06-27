@@ -1,3 +1,4 @@
+Utilisateur connecté et SecurityContextHolder
 
 ## 🎯 Objectif
 
