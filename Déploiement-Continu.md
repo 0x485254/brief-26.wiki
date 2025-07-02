@@ -1,6 +1,6 @@
-# 🚀 Déploiement Continu   
+# 🚀 Déploiement Continu - serveur Web auto hébergé 
 
-## serveur Web auto hébergé [Raspberry Pi 5 - Linux Debian ] 
+[Raspberry Pi 5 - Linux Debian ] 
 
 Ce document explique le fonctionnement du **déploiement continu** mis en place pour le projet **EasyGroup Interpromo**, en utilisant :
 
